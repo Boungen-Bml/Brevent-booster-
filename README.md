@@ -23,7 +23,7 @@ Turn ON: USB Debugging
 ### ⚡ Option A: All-in-One Single Line Command (Copy Once & Run)
 > ⚠️ HOW TO USE: Copy the entire command below, replace every PACKAGE_NAME with your game's actual package name, and run it all at once.
 
-```pm trim-caches 999G && cmd power set-adaptive-power-saver-enabled false && cmd power set-fixed-performance-mode-enabled true && cmd activity set-standby-bucket PACKAGE_NAME active && cmd device_config put game_overlay PACKAGE_NAME mode=2,downscaleFactor=0.9,fps=:mode=3,fps=30 && cmd game mode performance PACKAGE_NAME && cmd package compile -m speed -f PACKAGE_NAME && cmd appops set <package_name> RUN_ANY_IN_BACKGROUND allow dumpsys deviceidle whitelist +<package_name>```
+```pm trim-caches 999G && cmd power set-adaptive-power-saver-enabled false && cmd power set-fixed-performance-mode-enabled true && cmd activity set-standby-bucket PACKAGE_NAME active && cmd game mode performance PACKAGE_NAME && cmd package compile -m speed -f PACKAGE_NAME && cmd appops set <package_name> RUN_ANY_IN_BACKGROUND allow dumpsys deviceidle whitelist +<package_name>```
 
 
 ### 📋 Option B: Individual Commands (Run Step-by-Step)
