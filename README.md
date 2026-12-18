@@ -1,11 +1,31 @@
 # Brevent-booster-
 
+★ ADB Fix: Enable These Settings First!
+
+SAMSUNG (All Galaxy Series) Go to: Settings Security and Privacy
+
+Turn OFF: Auto Blocker
+
+XIAOMI / REDMI / POCO /BLACK SHARK Go to: Developer Options
+
+Turn ON: USB Debugging (Security Settings)
+
+OPPO / REALME / ONEPLUS Go to: Developer Options
+
+Turn ON: Disable permission monitoring
+
+VIVO/IQOO Go to: Developer Options
+
+Turn ON: USB Debugging
+
+(Security Settings) & Simulate Input
+
 # 🚀 Android Gaming Performance Commands (No Root | Brevent & ADB)
 A safe, native Android ADB command set to boost gaming performance, reduce micro-stutter, and optimize background resources without Root 
 
 ---
 ## ⚙️ Important Parameters to Customize Before Running
-Before copying the commands below, you can customize two parameters inside the game_overlay command (mode=2,downscaleFactor=0.9,fps=120:mode=3,fps=30) to match your device:
+Before copying the commands below, you can customize two parameters inside the game_overlay command (mode=2,downscaleFactor=0.9,fps=:mode=3,fps=30) to match your device:
 ### 1. downscaleFactor (Internal Render Resolution)
 Controls the internal rendering resolution of the game without shrinking your screen size. Lowering this value reduces GPU workload and increases FPS stability:
 
@@ -35,7 +55,7 @@ Before running the commands, apply these two settings on your device:
 ### ⚡ Option A: All-in-One Single Line Command (Copy Once & Run)
 > ⚠️ HOW TO USE: Copy the entire command below, replace every PACKAGE_NAME with your game's actual package name, and run it all at once.
 
-```pm trim-caches 999G && cmd power set-adaptive-power-saver-enabled false && cmd power set-fixed-performance-mode-enabled true && cmd activity set-standby-bucket PACKAGE_NAME active && cmd device_config put game_overlay PACKAGE_NAME mode=2,downscaleFactor=0.9,fps=120:mode=3,fps=30 && cmd game mode performance PACKAGE_NAME && cmd package compile -m speed -f PACKAGE_NAME && cmd appops set <package_name> RUN_ANY_IN_BACKGROUND allow dumpsys deviceidle whitelist +<package_name>```
+```pm trim-caches 999G && cmd power set-adaptive-power-saver-enabled false && cmd power set-fixed-performance-mode-enabled true && cmd activity set-standby-bucket PACKAGE_NAME active && cmd device_config put game_overlay PACKAGE_NAME mode=2,downscaleFactor=0.9,fps=:mode=3,fps=30 && cmd game mode performance PACKAGE_NAME && cmd package compile -m speed -f PACKAGE_NAME && cmd appops set <package_name> RUN_ANY_IN_BACKGROUND allow dumpsys deviceidle whitelist +<package_name>```
 
 
 ### 📋 Option B: Individual Commands (Run Step-by-Step)
