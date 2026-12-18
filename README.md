@@ -1,7 +1,8 @@
 # Brevent-booster-
 
 # 🚀 Android Gaming Performance Commands (No Root | Brevent & ADB)
-A safe, native Android ADB command set to boost gaming performance, reduce micro-stutter, and optimize background resources without Root (Compatible with Brevent, Shizuku, and Termux).
+A safe, native Android ADB command set to boost gaming performance, reduce micro-stutter, and optimize background resources without Root 
+
 ---
 ## ⚙️ Important Parameters to Customize Before Running
 Before copying the commands below, you can customize two parameters inside the game_overlay command (mode=2,downscaleFactor=0.9,fps=120:mode=3,fps=30) to match your device:
