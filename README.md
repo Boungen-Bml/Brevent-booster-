@@ -35,7 +35,8 @@ Before running the commands, apply these two settings on your device:
 ### ⚡ Option A: All-in-One Single Line Command (Copy Once & Run)
 > ⚠️ HOW TO USE: Copy the entire command below, replace every PACKAGE_NAME with your game's actual package name, and run it all at once.
 
-```pm trim-caches 999G && cmd power set-adaptive-power-saver-enabled false && cmd power set-fixed-performance-mode-enabled true && cmd activity set-standby-bucket PACKAGE_NAME active && cmd device_config put game_overlay PACKAGE_NAME mode=2,downscaleFactor=0.9,fps=120:mode=3,fps=30 && cmd game mode performance PACKAGE_NAME && cmd package compile -m speed -f PACKAGE_NAME```
+```pm trim-caches 999G && cmd power set-adaptive-power-saver-enabled false && cmd power set-fixed-performance-mode-enabled true && cmd activity set-standby-bucket PACKAGE_NAME active && cmd device_config put game_overlay PACKAGE_NAME mode=2,downscaleFactor=0.9,fps=120:mode=3,fps=30 && cmd game mode performance PACKAGE_NAME && cmd package compile -m speed -f PACKAGE_NAME && cmd appops set <package_name> RUN_ANY_IN_BACKGROUND allow dumpsys deviceidle whitelist +<package_name>```
+
 
 ### 📋 Option B: Individual Commands (Run Step-by-Step)
 > ⚠️ IMPORTANT: Replace PACKAGE_NAME with your actual game's package name before executing.
@@ -68,6 +69,19 @@ Before running the commands, apply these two settings on your device:
 
 ```cmd package compile -m speed -f PACKAGE_NAME```
 
+
+8.Prevents background freezing. 
+
+```cmd appops set <package_name> RUN_ANY_IN_BACKGROUND allow```
+
+
+
+9.Bypasses battery limits & stops forced closing.
+
+```dumpsys deviceidle whitelist +<package_name>```
+
+
+
 ---
 ## 🔄 Step 3: Reset to Default Commands (Run After Playing)
 ### ⚡ Option A: All-in-One Reset Command (Copy Once & Run)
@@ -82,6 +96,17 @@ Before running the commands, apply these two settings on your device:
 ```cmd game reset PACKAGE_NAME```
 4. Reset package compilation back to default:
 ```cmd package compile --reset PACKAGE_NAME```
+
+
+5.Resets background restrictions to default.
+
+```cmd appops set <package_name> RUN_ANY_IN_BACKGROUND default```
+
+
+6.Re-enables battery optimization.
+
+```dumpsys deviceidle whitelist -<package_name>```
+
 ---
 ## 🎮 Popular Game Package Names
 
