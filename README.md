@@ -155,4 +155,4 @@ Roblox	```com.roblox.client```
 ---
 ## 🛡️ Safety & Performance Notes
 * Performance Mode Warning: set-fixed-performance-mode-enabled true locks CPU/GPU clocks at a higher level for maximum stability, which will increase battery drain and device warmth. Always run Step 3 (Reset Commands) after your gaming session to restore normal battery life. (Hardware thermal protection remains active to keep your device safe).
-* 100% Native & Safe: Uses official Android shell commands (cmd & pm) without modifying game files, OBB, or memory (Zero ban risk).
+  Native & Safe: Uses official Android shell commands (cmd & pm) without modifying game files, OBB, or memory (Zero ban risk).
