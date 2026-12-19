@@ -26,7 +26,7 @@ Turn ON: USB Debugging
 
 • Performance & Battery Warning: Performance and FPS commands push your CPU/GPU to the limit, which will increase device warmth and battery drain. Note that the "compile" command may take 10–30 seconds to finish—this is normal, so please wait until it completes. Running Step 3 (Reset Commands) after your session is optional, though recommended to restore normal battery life. (Your device's thermal protection remains active).
 
-• Match FPS to Your Screen Refresh Rate: In Command #5-9 make sure to change the FPS value (60, 90, 120, or 144) to match your phone's actual screen refresh rate. Setting an FPS higher than what your screen supports will not increase your real frame rate and may cause screen flickering or frame drops.
+• Match FPS to Your Screen Refresh Rate: In Command #9 make sure to change the FPS value (60, 90, 120, or 144) to match your phone's actual screen refresh rate. Setting an FPS higher than what your screen supports will not increase your real frame rate and may cause screen flickering or frame drops.
 
 • Compatibility & Errors: Some commands require Android 11/12+ and may be restricted by certain phone brands. If you see an error or "unknown command," simply skip it and continue—it will not harm your device.
 
