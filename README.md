@@ -71,17 +71,22 @@ Turn ON: USB Debugging
 
 ---
 ## 🔄 Step 3: Reset to Default Commands (Run After Playing)
-### ⚡ Option A: All-in-One Reset Command (Copy Once & Run)
-```cmd power set-fixed-performance-mode-enabled false && cmd power set-adaptive-power-saver-enabled true && cmd game reset PACKAGE_NAME && cmd package compile --reset PACKAGE_NAME```
 
 ### 📋 Option B: Individual Reset Commands
 1. Disable fixed performance mode:
+
 ```cmd power set-fixed-performance-mode-enabled false```
+
 2. Re-enable adaptive power saver:
+
 ```cmd power set-adaptive-power-saver-enabled true```
+
 3. Reset game overlay and mode settings:
+
 ```cmd game reset PACKAGE_NAME```
+
 4. Reset package compilation back to default:
+
 ```cmd package compile --reset PACKAGE_NAME```
 
 
