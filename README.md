@@ -23,11 +23,16 @@ Turn ON: USB Debugging
 ## 🛡️ Safety & Performance Notes
 
 
-* **Performance & Battery Warning:** Commands like `set-fixed-performance-mode-enabled true`, `cmd game set --fps 120`, and background whitelisting (`appops` / `deviceidle`) push your CPU/GPU for maximum stability and keep the game active in the background. This will increase battery drain and device warmth. Always run **Step 3 (Reset Commands)** after your gaming session to restore normal battery life. *(Hardware thermal protection remains active to keep your device safe).*
-* **Compatibility & Errors:** Some commands (like Fixed Performance Mode or 120 FPS Intervention) require **Android 11/12+** and may be restricted by certain brands (e.g., MIUI/HyperOS, OneUI). If a command shows an error or "unknown command", simply skip it and continue—it will not harm your device.
-* **100% Native & Ban-Safe:** Uses official Android shell commands (`cmd`, `pm`, `dumpsys`, `appops`) without modifying game files, OBB, or memory (**Zero ban risk**).
-* **Optional (If a Game Blocks Debugging):** Most games work fine without this step. However, if a strict game asks you to disable debugging before launching, simply turn off **Wireless Debugging** after running the commands—your tweaks will stay active. Turn it back on later only when you want to run **Step 3 (Reset Commands)**.
+⚠️ IMPORTANT NOTES BEFORE YOU START
 
+• Performance & Battery Warning: Performance and FPS commands push your CPU/GPU to the limit, which will increase device warmth and battery drain. Note that the "compile" command may take 10–30 seconds to finish—this is normal, so please wait until it completes. Running Step 3 (Reset Commands) after your session is optional, though recommended to restore normal battery life. (Your device's thermal protection remains active).
+
+• Compatibility & Errors: Some commands require Android 11/12+ and may be restricted by certain phone brands. If you see an error or "unknown command," simply skip it and continue—it will not harm your device.
+
+• System-Level Commands (No Game File Edits): These are standard Android system commands that only adjust device performance. They do not modify game files, OBB, or memory. (Note: While this method does not alter the game itself, anti-cheat policies vary by game—use at your own discretion).
+
+• If a Game Asks to Disable Developer Options / Debugging: If your game blocks you and asks to turn off Developer Options or Debugging, simply turn them off to play (The game only asks this as a standard security measure to prevent external PC connections or tampering while playing—it does not mean you are getting banned).
+(Note: Turning this off will stop Brevent from running in the background, though your applied tweaks will remain active). Whenever you want to reset after playing, just turn Developer Options back on and run Step 3 (Reset Commands) below. 😊
 
 
 > ⚠️ IMPORTANT: Replace PACKAGE_NAME with your actual game's package name before executing.
@@ -74,7 +79,7 @@ Turn ON: USB Debugging
 ---
 ## 🔄 Step 3: Reset to Default Commands (Run After Playing)
 
-### 📋 Option B: Individual Reset Commands
+
 1. Disable fixed performance mode:
 
 ```cmd power set-fixed-performance-mode-enabled false```
