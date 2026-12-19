@@ -20,13 +20,14 @@ Turn ON: USB Debugging
 
 (Security Settings) & Simulate Input
 
-### ⚡ Option A: All-in-One Single Line Command (Copy Once & Run)
-> ⚠️ HOW TO USE: Copy the entire command below, replace every PACKAGE_NAME with your game's actual package name, and run it all at once.
+## 🛡️ Safety & Performance Notes
 
-```pm trim-caches 999G && cmd power set-adaptive-power-saver-enabled false && cmd power set-fixed-performance-mode-enabled true && cmd activity set-standby-bucket PACKAGE_NAME active && cmd game mode performance PACKAGE_NAME && cmd package compile -m speed -f PACKAGE_NAME && cmd appops set <package_name> RUN_ANY_IN_BACKGROUND allow dumpsys deviceidle whitelist +<package_name>```
+* **Performance & Battery Warning:** Commands like `set-fixed-performance-mode-enabled true`, `cmd game set --fps 120`, and background whitelisting (`appops` / `deviceidle`) push your CPU/GPU for maximum stability and keep the game active in the background. This will increase battery drain and device warmth. Always run **Step 3 (Reset Commands)** after your gaming session to restore normal battery life. *(Hardware thermal protection remains active to keep your device safe).*
+* **Compatibility & Errors:** Some commands (like Fixed Performance Mode or 120 FPS Intervention) require **Android 11/12+** and may be restricted by certain brands (e.g., MIUI/HyperOS, OneUI). If a command shows an error or "unknown command", simply skip it and continue—it will not harm your device.
+* **100% Native & Ban-Safe:** Uses official Android shell commands (`cmd`, `pm`, `dumpsys`, `appops`) without modifying game files, OBB, or memory (**Zero ban risk**).
 
 
-### 📋 Option B: Individual Commands (Run Step-by-Step)
+
 > ⚠️ IMPORTANT: Replace PACKAGE_NAME with your actual game's package name before executing.
 
 1. Trim system caches to free up storage and speed up loading:
@@ -59,10 +60,12 @@ Turn ON: USB Debugging
 ```cmd appops set <package_name> RUN_ANY_IN_BACKGROUND allow```
 
 
-
 8.Bypasses battery limits & stops forced closing.
 
 ```dumpsys deviceidle whitelist +<package_name>```
+
+9.Unlock 120 FPS & Force Performance Mode (Android 12+):
+```cmd game set --mode performance --fps 120 PACKAGE_NAME```
 
 
 
@@ -117,6 +120,3 @@ Genshin Impact	```com.miHoYo.GenshinImpact```
 Roblox	```com.roblox.client```
 
 ---
-## 🛡️ Safety & Performance Notes
-* Performance Mode Warning: set-fixed-performance-mode-enabled true locks CPU/GPU clocks at a higher level for maximum stability, which will increase battery drain and device warmth. Always run Step 3 (Reset Commands) after your gaming session to restore normal battery life. (Hardware thermal protection remains active to keep your device safe).
-  Native & Safe: Uses official Android shell commands (cmd & pm) without modifying game files, OBB, or memory (Zero ban risk).
