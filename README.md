@@ -107,28 +107,3 @@ Turn ON: USB Debugging
 ```dumpsys deviceidle whitelist -<package_name>```
 
 ---
-## 🎮 Popular Game Package Names
-
-Game Title	Package Name
-
-Free Fire	```com.dts.freefireth```
-
-Free Fire MAX	```com.dts.freefiremax```
-
-BGMI (Battlegrounds Mobile India)	```com.pubg.imobile```
-
-PUBG Mobile (Global)	```com.tencent.ig```
-
-Call of Duty: Mobile (Global)	```com.activision.callofduty.shooter```
-
-Call of Duty: Mobile (Garena)	```com.garena.game.codm```
-
-Arena of Valor / RoV	```com.garena.game.kgth```
-
-Mobile Legends: Bang Bang (MLBB)	```com.mobile.legends```
-
-Genshin Impact	```com.miHoYo.GenshinImpact```
-
-Roblox	```com.roblox.client```
-
----
