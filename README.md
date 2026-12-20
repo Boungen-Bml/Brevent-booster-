@@ -38,41 +38,38 @@ Turn ON: USB Debugging
 
 > ⚠️ IMPORTANT: Replace PACKAGE_NAME with your actual game's package name before executing.
 
-1. Trim system caches to free up storage and speed up loading:
 
-```pm trim-caches 999G```
-
-2. Disable adaptive power saver to prevent sudden speed drops:
+1. Disable adaptive power saver to prevent sudden speed drops:
 
 ```cmd power set-adaptive-power-saver-enabled false```
 
-3. Enable fixed performance mode for stable CPU/GPU clocks:
+2. Enable fixed performance mode for stable CPU/GPU clocks:
 
 ```cmd power set-fixed-performance-mode-enabled true```
 
-4. Keep the game in the "Active" standby bucket:
+3. Keep the game in the "Active" standby bucket:
 
 ```cmd activity set-standby-bucket PACKAGE_NAME active```
 
-5. Activate Performance Mode for the game:
+4. Activate Performance Mode for the game:
 
 ```cmd game mode performance PACKAGE_NAME```
 
-6. Force-compile the game package ahead-of-time to eliminate stutter:
+5. Force-compile the game package ahead-of-time to eliminate stutter:
 
 ```cmd package compile -m speed -f PACKAGE_NAME```
 
 
-7.Prevents background freezing. 
+6.Prevents background freezing. 
 
 ```cmd appops set <package_name> RUN_ANY_IN_BACKGROUND allow```
 
 
-8.Bypasses battery limits & stops forced closing.
+7.Bypasses battery limits & stops forced closing.
 
 ```dumpsys deviceidle whitelist +<package_name>```
 
-9.Unlock 120 FPS & Force Performance Mode (Android 12+):
+8.Unlock 120 FPS & Force Performance Mode (Android 12+):
 ```cmd game set --mode performance --fps 120 PACKAGE_NAME```
 
 
@@ -89,22 +86,21 @@ Turn ON: USB Debugging
 
 ```cmd power set-adaptive-power-saver-enabled true```
 
-3. Reset game overlay and mode settings:
 
-```cmd game reset PACKAGE_NAME```
-
-4. Reset package compilation back to default:
-
-```cmd package compile --reset PACKAGE_NAME```
-
-
-5.Resets background restrictions to default.
+3.Resets background restrictions to default.
 
 ```cmd appops set <package_name> RUN_ANY_IN_BACKGROUND default```
 
 
-6.Re-enables battery optimization.
+4.Re-enables battery optimization.
 
 ```dumpsys deviceidle whitelist -<package_name>```
 
 ---
+5. Reset game overlay and mode settings:
+
+```cmd game reset PACKAGE_NAME```
+
+
+
+
